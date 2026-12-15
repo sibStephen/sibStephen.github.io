@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T04:42:01.657Z",
+  "generatedAt": "2026-12-15T11:27:10.801Z",
   "agent": {
     "name": "Sibu Tech News Agent",
     "provider": "Google Gemini",
@@ -7,61 +7,60 @@
     "schedule": "Weekly",
     "observability": "Langfuse"
   },
-  "summary": "This week's enterprise technology stories highlight AI security concerns, web platform organizational shifts, automated chemistry breakthroughs, and AI agent integration in enterprise productivity tools.",
+  "summary": "This week's tech developments focus on critical cybersecurity threats, enterprise cloud outages, advancements in AI agent infrastructure, high-speed AI computer control, and sustained demand for GPU cloud hardware.",
   "items": [
     {
-      "title": "UK says cyberattack on pensions department was ‘AI-enabled’",
-      "summary": "British Prime Minister Andy Burnham described a cyberattack targeting the U.K. welfare department as a serious incident enabled by artificial intelligence. The event underscores growing cybersecurity concerns regarding AI-assisted threats to critical public services.",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/11/30/uk-says-cyberattack-on-welfare-department-was-ai-enabled/",
-      "publishedAt": "2026-11-30T17:28:24.000Z",
+      "title": "One of the most critical Windows vulnerabilities ever keeps getting hammered",
+      "summary": "Ongoing exploitation of the NemesIIS vulnerability continues to impact Windows environments worldwide. Security teams must prioritize mitigation as active attacks target unpatched enterprise systems.",
+      "source": "Ars Technica",
+      "url": "https://arstechnica.com/security/2026/12/one-of-the-most-critical-windows-vulnerabilities-ever-keeps-getting-hammered/",
+      "publishedAt": "2026-12-14T21:38:06.000Z",
       "topics": [
-        "Cybersecurity",
-        "AI"
-      ]
-    },
-    {
-      "title": "Anthropic says its AI hasn’t broken current encryption standards",
-      "summary": "Anthropic responded to public speculation after a cryptic post raised fears of a potential vulnerability in modern cryptographic methods. The company confirmed that its artificial intelligence models have not broken current encryption standards.",
-      "source": "The Verge",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1047388/a-mystery-cybersecurity-paper-is-sowing-panic-in-the-ai-world",
-      "publishedAt": "2026-11-30T23:06:28.000Z",
-      "topics": [
-        "AI",
         "Cybersecurity"
       ]
     },
     {
-      "title": "Amazon takes another shot at productivity software, this time with AI agents",
-      "summary": "Amazon is introducing new productivity tools powered by autonomous AI agents capable of editing documents, spreadsheets, and presentations. The initiative represents Amazon's latest strategy to embed AI assistant capabilities directly into workplace software workflows.",
+      "title": "A month after declaring \"Code Red,\" Microsoft suffers another outage",
+      "summary": "Microsoft Azure experienced an 11-hour cloud outage caused by tooling and permissions issues that delayed automated recovery. The event underscores ongoing reliability challenges for enterprise cloud infrastructure.",
       "source": "Ars Technica",
-      "url": "https://arstechnica.com/information-technology/2026/11/amazon-takes-another-shot-at-productivity-software-this-time-with-ai-agents/",
-      "publishedAt": "2026-11-30T20:13:36.000Z",
+      "url": "https://arstechnica.com/gadgets/2026/12/microsoft-cloud-reliability-woes-continue-with-11-hour-azure-outage/",
+      "publishedAt": "2026-12-14T19:47:27.000Z",
       "topics": [
-        "AI",
+        "Cloud platforms",
         "Developer tools"
       ]
     },
     {
-      "title": "Automattic’s troubles continue with more layoffs, sources say",
-      "summary": "Automattic reportedly laid off over 30 employees in November, following a previous round of staff cuts in October. The downsizing reflects ongoing business challenges across major web content platform providers.",
+      "title": "OpenAI’s Skydive offers high-speed voice-controlled computer use",
+      "summary": "OpenAI introduced Skydive to enable users to control their desktop computers using direct voice commands. The tool leverages advanced models to execute complex tasks significantly faster than manual human operation.",
       "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/11/30/automattics-troubles-continue-with-more-layoffs-sources-say/",
-      "publishedAt": "2026-11-30T19:14:57.000Z",
+      "url": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/",
+      "publishedAt": "2026-12-14T19:38:11.000Z",
       "topics": [
-        "Web development",
-        "Content platforms"
+        "Artificial intelligence",
+        "Developer tools"
       ]
     },
     {
-      "title": "New AI-driven chemistry discovery points the way to ‘alien science’",
-      "summary": "Google and Molecule.one used artificial intelligence to uncover a commercially relevant chemical reaction for automated laboratories. The discovery demonstrates the potential of AI to advance digital engineering across materials science and drug development.",
+      "title": "ClickHouse raises $500M at $25B valuation from Goldman Sachs",
+      "summary": "ClickHouse secured $500 million in new funding to scale its database platform tailored for AI agents. The investment reflects rising enterprise demand for specialized data infrastructure optimized for agentic AI workloads.",
       "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science/",
-      "publishedAt": "2026-11-30T17:00:00.000Z",
+      "url": "https://techcrunch.com/2026/12/14/clickhouse-raises-500m-at-25b-valuation-from-goldman-sachs/",
+      "publishedAt": "2026-12-14T19:20:57.000Z",
       "topics": [
-        "AI",
-        "Digital engineering"
+        "Developer tools",
+        "Artificial intelligence"
+      ]
+    },
+    {
+      "title": "Oracle said it immediately sold Microsoft’s abandoned GPUs",
+      "summary": "Oracle confirmed that Microsoft wound down a major cloud contract, but Oracle immediately resold the liberated GPU capacity to other customers. The fast turnaround demonstrates strong ongoing enterprise demand for AI cloud compute resources.",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/15/oracle-said-it-immediately-sold-microsofts-abandoned-gpus/",
+      "publishedAt": "2026-12-15T01:06:42.000Z",
+      "topics": [
+        "Cloud platforms",
+        "Artificial intelligence"
       ]
     }
   ]
