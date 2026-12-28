@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T11:27:10.801Z",
+  "generatedAt": "2026-12-28T23:49:13.308Z",
   "agent": {
     "name": "Sibu Tech News Agent",
     "provider": "Google Gemini",
@@ -7,60 +7,61 @@
     "schedule": "Weekly",
     "observability": "Langfuse"
   },
-  "summary": "This week's tech developments focus on critical cybersecurity threats, enterprise cloud outages, advancements in AI agent infrastructure, high-speed AI computer control, and sustained demand for GPU cloud hardware.",
+  "summary": "This week's technology developments focus on the evolving security challenges introduced by artificial intelligence, major infrastructure outages from cyberattacks, and emerging strategies for AI startups navigating platform competition.",
   "items": [
     {
-      "title": "One of the most critical Windows vulnerabilities ever keeps getting hammered",
-      "summary": "Ongoing exploitation of the NemesIIS vulnerability continues to impact Windows environments worldwide. Security teams must prioritize mitigation as active attacks target unpatched enterprise systems.",
-      "source": "Ars Technica",
-      "url": "https://arstechnica.com/security/2026/12/one-of-the-most-critical-windows-vulnerabilities-ever-keeps-getting-hammered/",
-      "publishedAt": "2026-12-14T21:38:06.000Z",
+      "title": "AI’s gift to workers in 2027 could be more security holes to patch",
+      "summary": "Artificial intelligence has squeezed junior software development roles while driving an increased demand for cybersecurity defenders to patch code vulnerabilities. Experts suggest AI adoption may create more security flaws that require human oversight to remediate.",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
+      "publishedAt": "2026-12-28T22:30:28.000Z",
       "topics": [
+        "AI",
+        "Cybersecurity",
+        "Developer tools"
+      ]
+    },
+    {
+      "title": "2026 was the year that AI changed security forever",
+      "summary": "Artificial intelligence reshaped the modern cybersecurity landscape throughout 2026 across defense and threat vectors. The transition brought a mixture of tangible benefits, heightened risks, and significant industry hype.",
+      "source": "Ars Technica",
+      "url": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/",
+      "publishedAt": "2026-12-28T13:00:38.000Z",
+      "topics": [
+        "AI",
         "Cybersecurity"
       ]
     },
     {
-      "title": "A month after declaring \"Code Red,\" Microsoft suffers another outage",
-      "summary": "Microsoft Azure experienced an 11-hour cloud outage caused by tooling and permissions issues that delayed automated recovery. The event underscores ongoing reliability challenges for enterprise cloud infrastructure.",
-      "source": "Ars Technica",
-      "url": "https://arstechnica.com/gadgets/2026/12/microsoft-cloud-reliability-woes-continue-with-11-hour-azure-outage/",
-      "publishedAt": "2026-12-14T19:47:27.000Z",
+      "title": "Springer Nature’s websites have been offline for days after a cyberattack",
+      "summary": "Major scientific publisher Springer Nature suspended several digital systems following a cyberattack detected on December 24th. The resulting outage has temporarily cut off online access to thousands of peer-reviewed research papers.",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/tech/1062898/springer-nature-outage-cyberattack",
+      "publishedAt": "2026-12-28T15:46:39.000Z",
       "topics": [
-        "Cloud platforms",
-        "Developer tools"
+        "Cybersecurity",
+        "Web development"
       ]
     },
     {
-      "title": "OpenAI’s Skydive offers high-speed voice-controlled computer use",
-      "summary": "OpenAI introduced Skydive to enable users to control their desktop computers using direct voice commands. The tool leverages advanced models to execute complex tasks significantly faster than manual human operation.",
+      "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
+      "summary": "Leading platform providers like OpenAI and Anthropic continue to expand rapidly into adjacent software markets. Industry executives share core strategies to help artificial intelligence startups stay competitive as major foundation model creators launch overlapping features.",
       "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/",
-      "publishedAt": "2026-12-14T19:38:11.000Z",
+      "url": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
+      "publishedAt": "2026-12-28T20:33:01.000Z",
       "topics": [
-        "Artificial intelligence",
-        "Developer tools"
+        "AI",
+        "Digital engineering"
       ]
     },
     {
-      "title": "ClickHouse raises $500M at $25B valuation from Goldman Sachs",
-      "summary": "ClickHouse secured $500 million in new funding to scale its database platform tailored for AI agents. The investment reflects rising enterprise demand for specialized data infrastructure optimized for agentic AI workloads.",
+      "title": "The 20 top cybersecurity, government, legal, and regulatory startups from Disrupt Startup Battlefield",
+      "summary": "TechCrunch highlighted prominent early-stage startups focused on regulatory technology, legal software, and security defenses. The selected cohort highlights key technical innovations emerging across cybersecurity and government technology sectors.",
       "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/14/clickhouse-raises-500m-at-25b-valuation-from-goldman-sachs/",
-      "publishedAt": "2026-12-14T19:20:57.000Z",
+      "url": "https://techcrunch.com/2026/12/28/the-20-top-cybersecurity-government-legal-and-regulatory-startups-from-disrupt-startup-battlefield/",
+      "publishedAt": "2026-12-28T15:00:00.000Z",
       "topics": [
-        "Developer tools",
-        "Artificial intelligence"
-      ]
-    },
-    {
-      "title": "Oracle said it immediately sold Microsoft’s abandoned GPUs",
-      "summary": "Oracle confirmed that Microsoft wound down a major cloud contract, but Oracle immediately resold the liberated GPU capacity to other customers. The fast turnaround demonstrates strong ongoing enterprise demand for AI cloud compute resources.",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/15/oracle-said-it-immediately-sold-microsofts-abandoned-gpus/",
-      "publishedAt": "2026-12-15T01:06:42.000Z",
-      "topics": [
-        "Cloud platforms",
-        "Artificial intelligence"
+        "Cybersecurity"
       ]
     }
   ]
